@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landslide Slim</title>
+<meta name="description" content="Landslide Slim simulates landslide runout over real terrain with three numerical schemes.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/mark.svg" alt="" width="34" height="34"><span>Landslide Slim</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="download.html">Download</a></li>
+      <li><a href="documentation.html">Documentation</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap cols">
+    <div class="c5">
+      <h1>Simulate landslide runout on real terrain</h1>
+      <p class="lede" data-site="intro">Landslide Slim is a desktop program that simulates how far, how fast and how deep a landslide travels over real terrain.</p>
+      <div class="actions">
+        <a class="btn btn-primary" id="hero-download" href="download.html">Download</a>
+        <a class="btn btn-secondary" href="documentation.html">Read the manuals</a>
+      </div>
+      <p class="small hero-meta" id="hero-meta"></p>
+    </div>
+    <figure class="c7">
+      <img src="assets/img/attabad-deposit.jpg" width="1500" height="883"
+           alt="Map of simulated deposit depth of the Attabad rock avalanche, deepest in the valley floor below the release area">
+      <figcaption><b>Fig. 1.</b> Final deposit depth of the 2010 Attabad rock avalanche, Hunza valley, Pakistan, simulated with the HLL scheme and the Voellmy closure (μ = 0.20, ξ = 150 m s⁻²). The red line outlines the release area; the dotted line encloses the area reached by the flow.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>What the program does</h2>
+    <p class="prose muted">One set of depth-averaged equations, written in global coordinates for steep terrain, solved by three interchangeable schemes that share all of the physics. A difference between two runs is therefore a difference between schemes, not between codes.</p>
+    <dl class="specs">
+      <div><dt>Numerical schemes</dt><dd>A staggered-grid scheme and second-order Rusanov and HLL finite-volume schemes (MUSCL-Heun), each with optional bed curvature and cliff handling: nine variants in all.</dd></div>
+      <div><dt>Friction</dt><dd>Coulomb and Voellmy closures, integrated implicitly, with static friction that holds material at rest on slopes gentler than its friction angle.</dd></div>
+      <div><dt>Terrain</dt><dd>DEMs downloaded from OpenTopography inside the program, or your own GeoTIFF, reprojected to a UTM grid. Release areas from a polygon, a circle or a factor-of-safety map.</dd></div>
+      <div><dt>Uncertainty</dt><dd>One-at-a-time sensitivity, Monte Carlo ensembles run in parallel, and calibration of the friction coefficient to an observed travel angle.</dd></div>
+      <div><dt>Verification</dt><dd>A built-in test suite of exact solutions: a lake at rest, sliding slabs on 30° and 60° slopes, dam breaks and static friction, run for every scheme.</dd></div>
+      <div><dt>Results</dt><dd>Maps of maximum depth, speed, impact pressure and deposit; time series, profiles and statistics; export to GeoTIFF, CSV, Excel, KMZ and animated GIF.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap cols">
+    <div class="c5">
+      <h2>From a DEM to a deposit in five steps</h2>
+      <p class="muted">The program walks you through a simulation in the same order every time.</p>
+      <ol class="steps">
+        <li><b>Site and terrain.</b> Find the site on the map and download or import the DEM.</li>
+        <li><b>Model.</b> Choose the flow type and the friction closure.</li>
+        <li><b>Parameters.</b> Set the release area, material, scheme, grid and simulated time.</li>
+        <li><b>Run.</b> Follow the flow while it computes, with mass and energy checked at every step.</li>
+        <li><b>Results.</b> Read runout, speeds and deposit, compare runs and export.</li>
+      </ol>
+    </div>
+    <figure class="c7">
+      <img src="assets/img/app-site-terrain.jpg" width="1600" height="846" loading="lazy"
+           alt="The Site and terrain step of Landslide Slim, with the DEM download fields beside a satellite map">
+      <figcaption><b>Fig. 2.</b> Step 1, Site and terrain: the area to download is drawn on the map, and the DEM source, bounds and UTM zone are filled in.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap cols">
+    <div class="c6">
+      <h2>Latest version</h2>
+      <div id="latest-release"><p class="empty">Loading…</p></div>
+    </div>
+    <div class="c6">
+      <h2>News</h2>
+      <div id="news-latest"><p class="empty">Loading…</p></div>
+      <p class="small" style="margin-top:1rem"><a href="news.html">All news</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>How to cite</h2>
+    <p class="prose muted">If you use Landslide Slim in published work, please cite the paper that describes it.</p>
+    <div class="cite">
+        <p data-site="citation">Shahzad, S.M., Hussain, G., Havenith, H.-B., Li, C., Havimov, F., Dias, H.C., Devi, S. Multi-scheme depth-averaged platform for landslide runout on steep terrain. Part I. Manuscript in preparation.</p>
+        <pre id="bibtex" data-site="bibtex"></pre>
+        <button class="btn btn-secondary" type="button" data-copy="#bibtex">Copy BibTeX</button>
+      </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="c5">
+      <div class="foot-name">Landslide Slim</div>
+      <p data-site="tagline">Depth-averaged landslide runout simulation on steep terrain</p>
+      <p data-site="address">Geology Research Unit, University of Liège, 4000 Liège, Belgium</p>
+    </div>
+    <div class="c4">
+      <ul>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="documentation.html">Documentation</a></li>
+        <li><a href="publications.html">How to cite</a></li>
+        <li><a href="contact.html">Report a problem</a></li>
+        <li hidden><a data-site-link="github" href="#">Source code</a></li>
+        <li hidden><a data-site-link="zenodo" href="#">Archived versions (Zenodo)</a></li>
+      </ul>
+    </div>
+    <div class="c3" style="grid-column: span 3">
+      <p><a data-site-mail href="mailto:syedmuzyan.shahzad@uliege.be">syedmuzyan.shahzad@uliege.be</a></p>
+      <p data-licence></p>
+    </div>
+  </div>
+</footer>
+<script src="assets/vendor/marked.min.js"></script>
+<script src="assets/vendor/purify.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
