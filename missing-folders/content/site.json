@@ -1,0 +1,12 @@
+{
+  "name": "Landslide Slim",
+  "tagline": "Depth-averaged landslide runout simulation on steep terrain",
+  "intro": "Landslide Slim is a desktop program that simulates how far, how fast and how deep a landslide travels over real terrain. It solves one set of depth-averaged equations with three interchangeable numerical schemes, so that results can be compared scheme against scheme on the same DEM, with the same physics.",
+  "email": "syedmuzyan.shahzad@uliege.be",
+  "address": "Geology Research Unit, University of Liège, 4000 Liège, Belgium",
+  "citation": "Shahzad, S.M., Hussain, G., Havenith, H.-B., Li, C., Havimov, F., Dias, H.C., Devi, S. Multi-scheme depth-averaged platform for landslide runout on steep terrain. Part I: Coulomb and Voellmy flows on staggered-grid, Rusanov and HLL MUSCL-Heun discretisations. Manuscript in preparation for Environmental Modelling & Software.",
+  "bibtex": "@unpublished{shahzad_landslideslim_partI,\n  author = {Shahzad, Syed Muzyan and Hussain, Ghulam and Havenith, Hans-Balder and Li, Chuan and Havimov, Farkhod and Dias, Helen Cristina and Devi, Sonia},\n  title  = {Multi-scheme depth-averaged platform for landslide runout on steep terrain. Part I: Coulomb and Voellmy flows on staggered-grid, Rusanov and HLL MUSCL-Heun discretisations},\n  note   = {Manuscript in preparation},\n  year   = {2026}\n}",
+  "licence": "",
+  "github": "",
+  "zenodo": ""
+}

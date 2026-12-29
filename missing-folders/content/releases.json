@@ -1,0 +1,15 @@
+{
+  "releases": [
+    {
+      "version": "0.5",
+      "date": "2026-12-20",
+      "status": "current",
+      "platform": "Windows 10/11, 64-bit",
+      "size": "",
+      "sha256": "",
+      "file": "",
+      "url": "",
+      "notes": "First public version, limited to landslide runout as a single-phase flow.\n\n- Coulomb and Voellmy closures\n- Nine solver variants: staggered grid, Rusanov and HLL (MUSCL-Heun), each with optional bed curvature and cliff handling\n- Release area from a polygon, a circle or a factor-of-safety map; internal strength, material zones, rainfall trigger and entrainment\n- DEM download from OpenTopography, or your own GeoTIFF\n- One-at-a-time sensitivity, Monte Carlo ensembles and friction calibration to an observed H/L\n- Exports: GeoTIFF, CSV/Excel, KMZ, GIF animations"
+    }
+  ]
+}
