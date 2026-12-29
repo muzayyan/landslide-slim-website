@@ -40,10 +40,13 @@ a:hover { color: var(--blue-dark); text-decoration-thickness: 2px; }
 
 /* ---------- header ---------- */
 .site-header { border-bottom: 1px solid var(--rule); background: var(--paper); }
-.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.5rem; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 9rem; }
 .brand { display: flex; align-items: center; gap: .65rem; color: var(--ink); text-decoration: none; }
-.brand img { width: 34px; height: 34px; }
-.brand span { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; letter-spacing: -0.01em; }
+.brand img { width: 120px; height: 120px; flex: none; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.08; }
+.brand-name { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; letter-spacing: -0.01em; }
+.brand-tag { font-family: var(--sans); font-size: .62rem; font-weight: 500; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--muted); margin-top: .2rem; }
 .brand:hover { color: var(--ink); }
 .nav ul { list-style: none; display: flex; gap: 1.6rem; margin: 0; padding: 0; }
 .nav a {
@@ -56,12 +59,19 @@ a:hover { color: var(--blue-dark); text-decoration-thickness: 2px; }
 
 @media (max-width: 860px) {
   .menu-btn { display: inline-block; }
-  .nav { position: absolute; left: 0; right: 0; top: 4.5rem; background: var(--paper); border-bottom: 1px solid var(--rule); display: none; z-index: 5; }
+  .nav { position: absolute; left: 0; right: 0; top: 9rem; background: var(--paper); border-bottom: 1px solid var(--rule); display: none; z-index: 5; }
   .nav.open { display: block; }
   .nav ul { flex-direction: column; gap: 0; padding: .5rem 1.5rem 1rem; }
   .nav a { display: block; padding: .6rem 0; border-bottom: 1px solid var(--rule); }
   .nav a[aria-current="page"] { border-bottom-color: var(--rule); font-weight: 600; }
   .site-header { position: relative; }
+}
+@media (max-width: 430px) {
+  .site-header .wrap { min-height: 7rem; }
+  .nav { top: 7rem; }
+  .brand img { width: 84px; height: 84px; }
+  .brand-name { font-size: 1.18rem; }
+  .brand-tag { font-size: .58rem; letter-spacing: .12em; }
 }
 
 /* ---------- type ---------- */
