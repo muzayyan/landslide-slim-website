@@ -214,9 +214,15 @@
   if (teamEl) {
     load("team").then((d) => {
       const m = d.members || [];
-      teamEl.innerHTML = m.length ? '<ul class="entries">' + m.map((x) =>
-        '<li class="entry">' + (x.photo ? '<img src="' + esc(x.photo) + '" alt="" width="96" style="float:right;margin-left:1rem">' : "") + '<h3 class="entry-title">' + (x.url ? '<a href="' + esc(x.url) + '">' + esc(x.name) + "</a>" : esc(x.name)) + "</h3>" +
-        '<div class="entry-meta">' + esc(x.role || "") + (x.affiliation ? ", " + esc(x.affiliation) : "") + "</div></li>").join("") + "</ul>"
+      teamEl.innerHTML = m.length ? '<ul class="people">' + m.map((x) =>
+        '<li class="person">' +
+        (x.photo ? '<img class="avatar" src="' + esc(x.photo) + '" alt="" width="88" height="88" loading="lazy">'
+                 : '<span class="avatar avatar-blank" aria-hidden="true"></span>') +
+        '<span class="person-text"><span class="person-name">' +
+        (x.url ? '<a href="' + esc(x.url) + '">' + esc(x.name) + "</a>" : esc(x.name)) + "</span>" +
+        '<span class="person-role">' + esc(x.role || "") + "</span>" +
+        (x.affiliation ? '<span class="person-aff">' + esc(x.affiliation) + "</span>" : "") +
+        "</span></span></li>").join("") + "</ul>"
         : '<p class="empty">No team members listed yet.</p>';
     }).catch(() => fail(teamEl, "team list"));
   }

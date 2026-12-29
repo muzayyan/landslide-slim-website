@@ -200,3 +200,14 @@ textarea { min-height: 9rem; resize: vertical; }
 .foot-name { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); font-weight: 600; margin-bottom: .3rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* ---------- team ---------- */
+.people { list-style: none; margin: 0; padding: 0; }
+.person { display: flex; align-items: center; gap: 1.1rem; padding: .95rem 0; border-bottom: 1px solid var(--rule); }
+.person:last-child { border-bottom: 0; }
+.avatar { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: none; background: var(--tint); }
+.avatar-blank { display: block; }
+.person-text { display: flex; flex-direction: column; line-height: 1.3; }
+.person-name { font-family: var(--serif); font-size: 1.14rem; font-weight: 600; }
+.person-role { font-family: var(--sans); font-size: .84rem; color: var(--ink); }
+.person-aff { font-family: var(--sans); font-size: .76rem; line-height: 1.4; color: var(--muted); margin-top: .1rem; }

@@ -1,6 +1,39 @@
 {
   "members": [
-    {"name": "Syed Muzyan Shahzad", "role": "Lead developer", "affiliation": "University of Liège", "url": "", "photo": ""},
-    {"name": "Hans-Balder Havenith", "role": "Scientific supervision", "affiliation": "University of Liège", "url": "", "photo": ""}
+    {
+      "name": "Syed Muzyan Shahzad",
+      "role": "Lead developer",
+      "affiliation": "Geology Research Unit, Department of Geology, University of Liège, Belgium",
+      "url": "",
+      "photo": "assets/img/team/shahzad.jpg"
+    },
+    {
+      "name": "Ghulam Hussain",
+      "role": "Main developer",
+      "affiliation": "ADAPT Centre, Technological University Dublin, Ireland",
+      "url": "",
+      "photo": "assets/img/team/hussain.jpg"
+    },
+    {
+      "name": "Hans-Balder Havenith",
+      "role": "Scientific lead",
+      "affiliation": "Geology Research Unit, Department of Geology, University of Liège, Belgium",
+      "url": "",
+      "photo": "assets/img/team/havenith.jpg"
+    },
+    {
+      "name": "Li Chuan",
+      "role": "Numerical schemes",
+      "affiliation": "School of Mathematics, Kunming University, China",
+      "url": "",
+      "photo": "assets/img/team/li-chuan.jpg"
+    },
+    {
+      "name": "Farkhod Hakimov",
+      "role": "Case studies and testing",
+      "affiliation": "Geology Research Unit, Department of Geology, University of Liège, Belgium",
+      "url": "",
+      "photo": "assets/img/team/hakimov.jpg"
+    }
   ]
 }
