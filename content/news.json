@@ -1,0 +1,20 @@
+{
+  "posts": [
+    {
+      "title": "Landslide Slim 0.5 is available",
+      "slug": "version-0-5",
+      "date": "2026-12-20",
+      "summary": "The first public version covers landslide runout with Coulomb and Voellmy closures, nine solver variants and built-in sensitivity analysis.",
+      "image": "assets/img/app-results.jpg",
+      "body": "Version 0.5 is the first public release of Landslide Slim. It is limited to landslide runout as a single-phase flow, and it contains everything needed to back-analyse a past event: DEM download, release area, Coulomb or Voellmy friction, the three numerical schemes and the sensitivity tools.\n\nThe installer and the release notes are on the [download page](download.html). The User Manual and the Theory and Methods Manual are on the [documentation page](documentation.html)."
+    },
+    {
+      "title": "Project website online",
+      "slug": "website-online",
+      "date": "2026-12-20",
+      "summary": "Releases, manuals, publications and news about Landslide Slim are now collected on this site.",
+      "image": "",
+      "body": "From now on, every version of Landslide Slim, its manuals and the papers that describe it will be published here. Questions and bug reports can be sent through the [contact page](contact.html)."
+    }
+  ]
+}
