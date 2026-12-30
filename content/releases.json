@@ -5,10 +5,10 @@
       "date": "2026-12-20",
       "status": "current",
       "platform": "Windows 10/11, 64-bit",
-      "size": "",
-      "sha256": "",
+      "size": "264 MB",
+      "sha256": "b0ee582248787c9f5acd97c455e8c9e4bcf59d144c03e2ce66dfea6888b66a38",
       "file": "",
-      "url": "",
+      "url": "https://github.com/muzayyan/landslide-slim-website/releases/download/v0.5/landslide-slim-0.5.0-Setup.exe",
       "notes": "First public version, limited to landslide runout as a single-phase flow.\n\n- Coulomb and Voellmy closures\n- Nine solver variants: staggered grid, Rusanov and HLL (MUSCL-Heun), each with optional bed curvature and cliff handling\n- Release area from a polygon, a circle or a factor-of-safety map; internal strength, material zones, rainfall trigger and entrainment\n- DEM download from OpenTopography, or your own GeoTIFF\n- One-at-a-time sensitivity, Monte Carlo ensembles and friction calibration to an observed H/L\n- Exports: GeoTIFF, CSV/Excel, KMZ, GIF animations"
     }
   ]
